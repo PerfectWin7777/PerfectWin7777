@@ -1,3 +1,4 @@
+<p>
 <a href="mountain/mount-cameroon.stl">
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.webp">
@@ -6,17 +7,20 @@
   <img src="assets/hero-light.webp" width="100%" alt="Tony Winter, geologist working in deep learning and computer vision. Animation: a neural network learns the shape of Mount Cameroon.">
 </picture>
 </a>
+</p>
 
 **AI for tectonics, geomorphology and mineral resource exploration**<br>
 **Open to PhD opportunities in AI for geosciences**<br>
 Founder, [ARKHEOX](https://arkheox.com) · Douala, Cameroon
 
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-phone-dark.webp">
   <source media="(max-width: 600px)" srcset="assets/work-phone-light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.webp">
   <img src="assets/work-light.webp" width="100%" alt="Three animations. Maps: a scanned geological map becomes GIS units and faults. Relief: rivers and ridges computed around Bafia, Cameroon. Minerals: the crystal structure of rutile, a titanium ore.">
 </picture>
+</p>
 
 | Open source | |
 |---|---|
