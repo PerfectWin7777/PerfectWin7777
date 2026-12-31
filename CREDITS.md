@@ -14,7 +14,7 @@ Screens and outputs of the real software and models, cropped.
 
 - **RiX**: output of RiX on a region of the USGS *Geologic Map of North America* that it never saw in training, from [its documentation](https://github.com/Arkheox/rix#names).
 - **PaleoTerrace**: Moselle valley near Épinal, France, never seen in training. From the [public demo](https://huggingface.co/spaces/PerfectWin/paleoterrace).
-- **ELI-GIS**: Kangaroo Island, Australia. Contains modified Copernicus Sentinel data.
+- **ELI-GIS**: the QGIS screen, two parts of one frame of the [ELI-GIS film](https://eli-gis.arkheox.com). La Pampa, Peru, 2000 to 2023, Landsat images, USGS/NASA. Areas are indicative, not checked in the field.
 - **Magma Studio, Tellura Studio**: example scenarios, not forecasts.
 - **PaleoTerrace, Magma Studio, Omi Studio, GSV Studio**: relief from Copernicus DEM GLO-30, © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA; all rights reserved.
 - **ArkheOx Hub**: a dataset page, with thin sections of IODP Expedition 362 (McNeill et al., 2017, Zenodo, CC0).
