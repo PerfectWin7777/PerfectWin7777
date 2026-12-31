@@ -1,11 +1,11 @@
 """Writes the relief learned by the network as a closed 3D model (binary STL), 58 km wide, heights x 2.
 
-    python to_stl.py        # reads snapshots.npz, writes mount-cameroon.stl
+    python to_stl.py        # reads learned_mountain.npy, writes mount-cameroon.stl
 """
 import numpy as np
 
 N, WIDTH_KM, EXAGGERATION, BASE_KM = 96, 58.4, 2.0, 1.2
-z = np.load("snapshots.npz")["maps"][-1].astype(np.float32)
+z = np.load("learned_mountain.npy")
 k = len(z) // N
 z = np.maximum(z.reshape(N, k, N, k).mean((1, 3)), 0) / 1000 * EXAGGERATION
 axis = (np.arange(N) - (N - 1) / 2) * WIDTH_KM / N

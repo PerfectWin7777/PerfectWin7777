@@ -9,7 +9,7 @@
 </a>
 </p>
 
-**[Read the code: the whole network in one short file, plain NumPy →](mountain/learn_mountain.py)**
+**[Read the code: a neural network step by step, in plain NumPy →](mountain/learn_mountain.py)**
 
 <sub>**What you see:** a small neural network looks at real elevation data and learns to redraw the mountain, a volcano about 60 km from Douala. You can also [turn the mountain in 3D](mountain/mount-cameroon.stl).</sub>
 
