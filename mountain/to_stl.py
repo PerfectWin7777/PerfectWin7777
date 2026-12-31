@@ -4,7 +4,7 @@
 """
 import numpy as np
 
-N, WIDTH_KM, EXAGGERATION, BASE_KM = 192, 58.4, 2.0, 1.2
+N, WIDTH_KM, EXAGGERATION, BASE_KM = 96, 58.4, 2.0, 1.2
 z = np.load("snapshots.npz")["maps"][-1].astype(np.float32)
 k = len(z) // N
 z = np.maximum(z.reshape(N, k, N, k).mean((1, 3)), 0) / 1000 * EXAGGERATION
