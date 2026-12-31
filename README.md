@@ -11,24 +11,21 @@
 
 **AI for tectonics, geomorphology and mineral resource exploration**<br>
 **Open to PhD opportunities in AI for geosciences**<br>
-Founder, [ARKHEOX](https://arkheox.com) · Douala, Cameroon
+Founder of [ARKHEOX](https://github.com/Arkheox), software and AI for the Earth sciences · Douala, Cameroon
 
 <p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-phone-dark.webp">
   <source media="(max-width: 600px)" srcset="assets/work-phone-light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.webp">
-  <img src="assets/work-light.webp" width="100%" alt="Three animations. Maps: a scanned geological map becomes GIS units and faults. Relief: rivers and ridges computed around Bafia, Cameroon. Minerals: the crystal structure of rutile, a titanium ore.">
+  <img src="assets/work-light.webp" width="100%" alt="Three animations. Relief: rivers and ridges computed around Bafia, Cameroon. Minerals: the crystal structure of rutile, a titanium ore. Reservoirs: CO₂ injected underground spreads below a caprock.">
 </picture>
 </p>
 
-| Open source | |
-|---|---|
-| **[RiX](https://github.com/Arkheox/rix)** | Turns a scanned geological map into GIS layers: units, faults and names |
-| **[RockTranslate](https://github.com/PerfectWin7777/RockTranslate)** | Translates scientific PDFs and keeps equations, tables and figures in place |
-| **[RockCompass](https://github.com/PerfectWin7777/rockcompass)** | Draws exact scientific figures from a short JSON description |
-| **[RockMorph](https://github.com/PerfectWin7777/RockMorph)** | Geomorphology inside QGIS: rivers, active tectonics, 3D relief |
+### Open source
 
-[Hugging Face](https://huggingface.co/PerfectWin) · [arkheox.com](https://arkheox.com)
+<p><a href="https://github.com/PerfectWin7777/RockTranslate"><picture><source media="(max-width: 600px)" srcset="assets/projects/rocktranslate-phone.webp"><img src="assets/projects/rocktranslate.webp" width="50%" alt="RockTranslate: translates scientific PDFs and keeps equations and tables in place."></picture></a><a href="https://github.com/PerfectWin7777/RockMorph"><picture><source media="(max-width: 600px)" srcset="assets/projects/rockmorph-phone.webp"><img src="assets/projects/rockmorph.webp" width="50%" alt="RockMorph: geomorphology in QGIS, with rivers, active tectonics and 3D relief."></picture></a><a href="https://github.com/PerfectWin7777/rockcompass"><picture><source media="(max-width: 600px)" srcset="assets/projects/rockcompass-phone.webp"><img src="assets/projects/rockcompass.webp" width="50%" alt="RockCompass: exact scientific figures from a short JSON description."></picture></a><a href="https://github.com/PerfectWin7777/ufno-co2-reproduction"><picture><source media="(max-width: 600px)" srcset="assets/projects/ufno-phone.webp"><img src="assets/projects/ufno.webp" width="50%" alt="U-FNO: reproduction of a neural operator for CO₂ storage."></picture></a></p>
 
-<sub>The mountain is real: a small neural network in plain NumPy learns it from elevation data. [Read the code](mountain/learn_mountain.py) or [turn it in 3D](mountain/mount-cameroon.stl). Elevation: Terrain Tiles (Mapzen, SRTM). Scanned map: USGS, Geologic Map of North America.</sub>
+[Hugging Face](https://huggingface.co/PerfectWin) · [LinkedIn](https://www.linkedin.com/in/tonywinter7777/) · [X](https://x.com/Wintertony7777)
+
+<sub>The mountain is real: a small neural network in plain NumPy learns it from elevation data. [Read the code](mountain/learn_mountain.py) or [turn it in 3D](mountain/mount-cameroon.stl). [Image credits](CREDITS.md).</sub>
