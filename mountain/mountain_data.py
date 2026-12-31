@@ -15,7 +15,11 @@ def load_mountain():
     if os.path.exists("mountain.npy"):                  # already downloaded
         return np.load("mountain.npy")
 
-    # number of the first map tile (7 x 7 tiles around the summit)
+    # The map of the world is cut into 2^ZOOM x 2^ZOOM square tiles (Web Mercator projection).
+    # Tile that holds the summit, LAT in radians in the second formula:
+    #     x = (LON + 180) / 360 * 2^ZOOM
+    #     y = (1 - asinh(tan(LAT)) / pi) / 2 * 2^ZOOM
+    # We take 7 x 7 tiles around it, so the first one is 3 tiles before.
     x0 = int((LON + 180) / 360 * 2 ** ZOOM) - 3
     y0 = int((1 - math.asinh(math.tan(math.radians(LAT))) / math.pi) / 2 * 2 ** ZOOM) - 3
 
@@ -25,7 +29,9 @@ def load_mountain():
             file = urllib.request.urlopen(URL.format(ZOOM, x0 + i, y0 + j)).read()
             tile = np.asarray(Image.open(io.BytesIO(file)).convert("RGB"), np.float32)
             red, green, blue = tile[:, :, 0], tile[:, :, 1], tile[:, :, 2]
-            altitude = red * 256 + green + blue / 256 - 32768          # the altitude is stored as a colour
+            # the altitude is stored as a colour:
+            #     altitude = red * 256 + green + blue / 256 - 32768
+            altitude = red * 256 + green + blue / 256 - 32768
             mountain[j * 256:(j + 1) * 256, i * 256:(i + 1) * 256] = altitude
 
     mountain = mountain[180:1716, 60:1596]                             # keep the volcano in the middle
