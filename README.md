@@ -1,6 +1,6 @@
 # Tony Winter
 
-**Geologist & Deep Learning, Computer Vision**<br>
+**Geologist working in deep learning and computer vision**<br>
 AI for tectonics, geomorphology and mineral resource exploration
 
 **Open to PhD opportunities in AI for geosciences**<br>
