@@ -28,6 +28,8 @@ Founder of **[ARKHEOX](https://github.com/Arkheox)** ([arkheox.com](https://arkh
 </picture>
 </p>
 
+**DrainNet, my current research: reading river patterns with AI.** I built a dataset of 762 river networks and showed that a general-purpose image model, never trained for geology, reads them better than models designed for the task. I also showed that my own fusion model brought no proven gain. These are cross-validation results; the final test is still to come.
+
 ### Open source
 
 My own projects, free to use. Click a picture to open its code.
